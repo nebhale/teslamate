@@ -1,0 +1,20 @@
+website/docs/integrations/home_assistant.md
+  s_1095ad3953eaf6::t_9f0ad1e876aa73 296,298-300,304-307,321,323,325-327,330,333,336,339-342,345-347,350,353,356,359-362,365,367,371-372,375-377,385-387,398-400,411-413,424-426,437
+  s_1095ad3953eaf6::t_59b9adffe43051 70-74,111-119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "009f6200b33bba4c689b494096eb76765eacb3be",
+  "prompts": {},
+  "sessions": {
+    "s_1095ad3953eaf6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a212b9-16b6-71f2-b16a-46eb4a921191",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Ben Hale <nebhale@nebhale.com>"
+    }
+  }
+}
